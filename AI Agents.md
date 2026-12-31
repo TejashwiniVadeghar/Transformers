@@ -50,3 +50,15 @@ Policy: Does it comply with rulesets/branch rules/environments (when configured)
 
 Fallback: Is rollback or escalation clear for high-risk changes?
 
+# A well-supervised agent contribution is:
+
+Understandable (clear goal and plan)
+
+Bounded (scoped changeset, least privilege)
+
+Reviewable (right owners involved, evidence present)
+
+Policy-compliant (rulesets/branch rules/environments respected)
+
+Reconstructable (audit trail supports post-hoc analysis)
+
