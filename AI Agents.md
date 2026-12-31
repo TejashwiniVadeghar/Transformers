@@ -32,5 +32,21 @@ After this initial pre-training, LLMs can be fine-tuned on a supervised learning
 
 # LLM is the brain of the Agent.
 
-#As agents become more capable, it can be tempting to imagine responsibility shifts to the system. It does not. Agentic systems may execute work, but humans remain accountable for outcomes and for the controls that govern execution.
+# As agents become more capable
+As agents become more capable it can be tempting to imagine responsibility shifts to the system. It does not. Agentic systems may execute work, but humans remain accountable for outcomes and for the controls that govern execution.
+
+# Practical review rubric for agent PRs
+When you review an agent PR, check:
+
+Intent: Is there a clear goal and a visible plan?
+
+Scope: Are the files changed aligned with the plan?
+
+Evidence: Do required checks pass? Are logs/artifacts available if needed?
+
+Ownership: Did the CODEOWNERS review sensitive areas (when configured)?
+
+Policy: Does it comply with rulesets/branch rules/environments (when configured)?
+
+Fallback: Is rollback or escalation clear for high-risk changes?
 
