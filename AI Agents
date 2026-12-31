@@ -32,3 +32,5 @@ After this initial pre-training, LLMs can be fine-tuned on a supervised learning
 
 # LLM is the brain of the Agent.
 
+#As agents become more capable, it can be tempting to imagine responsibility shifts to the system. It does not. Agentic systems may execute work, but humans remain accountable for outcomes and for the controls that govern execution.
+
